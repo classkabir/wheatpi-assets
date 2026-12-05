@@ -1,6 +1,6 @@
 [[CURRENCIES]]
-code="WHEATPI"
-issuer="GCZ6KMQJ6G3HWXRSCZVFSS765G56U5FJ5PCRUQHY6JLFIFRTT3ABQHGZ"
-name="Wheat"
-desc="A community wheat-themed token on Pi Testnet."
-image="https://classkabir.github.io/wheatpi-assets/WHEATPI.png"
+code = "WHEATPI"
+issuer = "GCZ6KMQJ6G3HWXRSCZVFSS765G56U5FJ5PCRUQHY6JLFIFRTT3ABQHGZ"
+name = "Wheat"
+desc = "A community wheat-themed token on Pi Testnet."
+image = "https://classkabir.github.io/wheatpi-assets/WHEATPI.png"
